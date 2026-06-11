@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+
+# Local environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/*.log
+logs/*.txt
+
+# Build outputs
+gohello
+dist/
+/tmp/
